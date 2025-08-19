@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Chatgpt (Nodo Procesar Respuesta IA)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .prompt-box {
+            background: #f8f9fa;
+            border-left: 5px solid #667eea;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .prompt-text {
+            line-height: 1.8;
+            color: #34495e;
+            font-size: 1.1rem;
+        }
+
+        .code-block {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 25px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+            overflow-x: auto;
+            border: 1px solid #4a5568;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .code-block code {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .keyword {
+            color: #f687b3;
+            font-weight: 600;
+        }
+
+        .string {
+            color: #68d391;
+        }
+
+        .comment {
+            color: #a0aec0;
+            font-style: italic;
+        }
+
+        .inline-code {
+            background: #e2e8f0;
+            color: #2d3748;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        .products-list {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        .products-list li {
+            margin: 8px 0;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .prompt-box {
+                padding: 20px;
+            }
+
+            .code-block {
+                padding: 15px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Prompt Chatgpt (Nodo Procesar Respuesta IA)</h1>
+        </div>
+
+        <div class="content">
+            <div class="prompt-box">
+                <div class="prompt-text">
+                    Modifica el siguiente bloque de código en JavaScript usado en un nodo Function en n8n. El objetivo es procesar la salida de una IA y validar productos permitidos según catálogo.<br><br>
+                    
+                    <strong>1. Reemplaza los productos permitidos actuales por los siguientes:</strong><br>
+                    <ul class="products-list">
+                        <li>Agenda corporativa</li>
+                        <li>Morral deportivo</li>
+                        <li>Esfero metálico</li>
+                    </ul>
+                    
+                    <strong>2. Reemplaza también los alias o sinónimos usados para identificar esos productos. Usa esta lista:</strong><br><br>
+                    
+                    <strong>Agenda corporativa:</strong><br>
+                    <ul class="products-list">
+                        <li>agenda</li>
+                        <li>cuaderno</li>
+                        <li>libreta</li>
+                        <li>planner</li>
+                    </ul>
+                    
+                    <strong>Morral deportivo:</strong><br>
+                    <ul class="products-list">
+                        <li>morral</li>
+                        <li>mochila</li>
+                        <li>bolso</li>
+                        <li>maletín</li>
+                    </ul>
+                    
+                    <strong>Esfero metálico:</strong><br>
+                    <ul class="products-list">
+                        <li>esfero</li>
+                        <li>bolígrafo</li>
+                        <li>lapicero</li>
+                        <li>pluma</li>
+                    </ul>
+                    
+                    <strong>3. Mantén toda la lógica del código original:</strong><br>
+                    <ul class="products-list">
+                        <li>Validar que el producto esté dentro de los permitidos</li>
+                        <li>Si no está, dejar producto como null y marcar error</li>
+                        <li>Detectar y extraer el correo electrónico desde el campo correspondiente o desde las notas</li>
+                        <li>Limpiar las notas quitando el correo y frases típicas</li>
+                        <li>Convertir cantidad y plazo de entrega a número</li>
+                        <li>Devolver un JSON final limpio y estructurado, compatible con el flujo original</li>
+                    </ul>
+                    
+                    Aquí está el código original a modificar:<br><br>
+                    
+                    <div class="code-block">
+                        <code>
+<span class="comment">[Pega aquí el código del nodo PROCESAR RESPUESTA IA]</span>
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
